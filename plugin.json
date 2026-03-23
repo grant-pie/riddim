@@ -1,0 +1,22 @@
+{
+  "slug": "Riddim",
+  "name": "Riddim",
+  "version": "2.0.0",
+  "license": "proprietary",
+  "brand": "Vonk",
+  "author": "Grant Pieterse",
+  "authorEmail": "grant@grantpieterse.com",
+  "authorUrl": "vonk.grantpieterse.com",
+  "pluginUrl": "",
+  "manualUrl": "",
+  "sourceUrl": "https://github.com/grant-pie/riddim",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "Riddim",
+      "name": "Riddim",
+      "description": "Step-sequenced drum pattern generator with fill mode and swing"
+    }
+  ]
+}
